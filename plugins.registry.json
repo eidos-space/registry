@@ -2,6 +2,39 @@
   "schemaVersion": 1,
   "plugins": [
     {
+      "id": "eidos.agent-devtools",
+      "name": "Agent DevTools",
+      "description": "Monitor concurrent Agent sessions, trace tool calls and compare token usage, cache hits and response times.",
+      "localization": {
+        "defaultLocale": "en",
+        "messages": {
+          "en": {
+            "plugin.name": "Agent DevTools",
+            "plugin.description": "Monitor concurrent Agent sessions, trace tool calls and compare token usage, cache hits and response times."
+          },
+          "zh-CN": {
+            "plugin.name": "Agent DevTools",
+            "plugin.description": "监控并发的 Agent 会话，追踪工具调用，对比 Token 用量、缓存命中率和响应速度。"
+          }
+        },
+        "name": "%plugin.name%",
+        "description": "%plugin.description%"
+      },
+      "category": "developer-tools",
+      "repo": "eidos-space/eidos-agent-devtools",
+      "version": "0.4.3",
+      "tag": "v0.4.3",
+      "asset": "eidos.agent-devtools-0.4.3.eidos-plugin",
+      "sha256": "42fe8b5ae4a0d029b1c06b1841d7782f0addd3a3dfe5edc0c3f833441940a7bc",
+      "preview": false,
+      "compatibility": "Eidos Lite 0.44.0 or later (Plugin API 3.21.0). Desktop only.",
+      "icon": {
+        "paths": [
+          "M2 12h5l3-9 4 18 3-9h5"
+        ]
+      }
+    },
+    {
       "id": "eidos.canvas",
       "name": "Canvas",
       "description": "Create and edit Obsidian JSON Canvas files in Eidos Lite.",
