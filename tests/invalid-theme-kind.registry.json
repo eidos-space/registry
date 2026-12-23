@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "plugins": [
     {
+      "mobile": false,
       "id": "example.slate-theme",
       "name": "Slate",
       "description": "A quiet light and dark theme.",

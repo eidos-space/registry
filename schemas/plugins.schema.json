@@ -18,6 +18,7 @@
         "additionalProperties": false,
         "required": [
           "id",
+          "mobile",
           "name",
           "description",
           "category",
@@ -30,6 +31,10 @@
           "compatibility"
         ],
         "properties": {
+          "mobile": {
+            "type": "boolean",
+            "description": "The publisher supports this release on both Android and iOS."
+          },
           "kind": {
             "const": "theme",
             "description": "Standalone Eidos Lite theme plugin."
@@ -141,6 +146,7 @@
           ]
         },
         "then": {
+          "properties": { "mobile": { "const": false } },
           "required": [
             "kind"
           ]

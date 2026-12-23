@@ -3,6 +3,7 @@
   "plugins": [
     {
       "kind": "theme",
+      "mobile": false,
       "id": "example.slate-theme",
       "name": "Slate",
       "description": "A quiet light and dark theme with bundled fonts.",

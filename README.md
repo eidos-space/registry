@@ -12,6 +12,10 @@ It reads the public registry at runtime and caches successful responses for
 
 `plugins.registry.json` is the official Marketplace catalog for Eidos Lite and `eidos serve`. It lists executable plugins and standalone Eidos Lite theme plugins. The old Desktop theme catalog is retired; themes use the same versioned `.eidos-plugin` package and checksum flow as other plugins.
 
+Each release declares `mobile` in `plugins.registry.json`. Android and iOS read
+`plugins.mobile-v1.registry.json`, generated from the releases with `mobile: true`.
+See [submission instructions](CONTRIBUTING.md#submit-a-plugin).
+
 To submit a plugin, publish a public GitHub Release containing `<id>-<version>.eidos-plugin`, then open a PR adding its entry. Include its category, exact version, tag, asset filename, SHA-256 of the uploaded bytes, a short description and a compatibility note. Optional icons contain SVG path data in a 24×24 viewBox, never markup or remote images. Optional screenshots reference PNG, JPEG, or WebP files in the plugin repository and include useful alt text; the marketplace resolves them from the repository's `main` branch.
 
 Published plugins do not have preview or stable channels. Authors should document experimental behavior and known limitations in their README. Keep `preview: false` in each registry entry while older Lite releases still require this internal compatibility field; it does not create a public release channel.
@@ -29,6 +33,7 @@ Publish `<id>-<version>.eidos-plugin` as a GitHub Release asset, then add an ent
 ```json
 {
   "kind": "theme",
+  "mobile": false,
   "id": "example.slate-theme",
   "name": "Slate",
   "description": "A quiet light and dark theme with bundled fonts.",

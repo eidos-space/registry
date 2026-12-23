@@ -5,6 +5,8 @@ on:
     paths:
       - '*.registry.json'
       - 'schemas/**'
+      - 'scripts/**'
+      - 'tests/**'
       - '.github/workflows/**'
   push:
     branches: [main]
@@ -23,6 +25,9 @@ jobs:
       - run: npm install -g ajv-cli@5.0.0
       - run: ajv validate -s schemas/extensions.schema.json -d extensions.registry.json
       - run: ajv validate -s schemas/plugins.schema.json -d plugins.registry.json
+      - run: node --test tests/mobile-registry.test.mjs
+      - run: node scripts/mobile-registry.mjs --check
+      - run: ajv validate -s schemas/plugins.schema.json -d plugins.mobile-v1.registry.json
       - run: ajv validate -s schemas/plugins.schema.json -d tests/theme-plugin.registry.json
       - run: ajv validate -s schemas/plugins.schema.json -d tests/localized-plugin.registry.json
       - run: |

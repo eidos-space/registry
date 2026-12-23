@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "plugins": [
     {
+      "mobile": false,
       "id": "eidos.agent-devtools",
       "name": "Agent DevTools",
       "description": "Monitor concurrent Agent sessions, trace tool calls and compare token usage, cache hits and response times.",
@@ -35,6 +36,7 @@
       }
     },
     {
+      "mobile": true,
       "id": "eidos.canvas",
       "name": "Canvas",
       "description": "Create and edit Obsidian JSON Canvas files in Eidos Lite.",
@@ -60,9 +62,10 @@
       "asset": "eidos.canvas-0.5.7.eidos-plugin",
       "sha256": "18eccc992758156c3be6a1efb85d2c1b6e1556087432e13871a3320a149462c2",
       "preview": false,
-      "compatibility": "Requires Eidos Lite desktop with Plugin API 3.7.0 or later. Opening Markdown cards in the right sidebar requires Eidos Lite 0.38.0 or later."
+      "compatibility": "Desktop requires Eidos Lite desktop with Plugin API 3.7.0 or later. Opening Markdown cards in the right sidebar requires Eidos Lite 0.38.0 or later. Android and iOS require builds with mobile plugin support."
     },
     {
+      "mobile": false,
       "id": "eidos.recent-history",
       "name": "Recent History",
       "description": "Automatically records file opening history",
@@ -91,6 +94,7 @@
       }
     },
     {
+      "mobile": true,
       "id": "eidos.markdown-title-sync",
       "name": "Markdown Title Sync",
       "description": "Keep Markdown filenames and existing leading H1 headings in sync when saving or renaming files.",
@@ -101,7 +105,7 @@
       "asset": "eidos.markdown-title-sync-0.2.0.eidos-plugin",
       "sha256": "e3c1504db29193b1f8fcae43adf402a44f5ce0748b42176d7d58042787328c1b",
       "preview": false,
-      "compatibility": "Requires Eidos Lite 0.29.0 or later with Plugin API 3.7.0. CLI Serve, Android and iOS are unsupported.",
+      "compatibility": "Desktop requires Eidos Lite 0.29.0 or later with Plugin API 3.7.0. CLI Serve is unsupported. Android and iOS require builds with plugin file hooks.",
       "localization": {
         "defaultLocale": "en",
         "messages": {
@@ -119,6 +123,7 @@
       }
     },
     {
+      "mobile": true,
       "id": "eidos.gpx-viewer",
       "name": "GPX Viewer",
       "description": "Explore GPX tracks, routes and waypoints on an interactive map with timeline playback, elevation and speed charts.",
@@ -129,7 +134,7 @@
       "asset": "eidos.gpx-viewer-0.2.0.eidos-plugin",
       "sha256": "7561ba49b5d07cb16db05b80e0c34a7b89be7e5f67a8f2ed3f36255b44fd3369",
       "preview": false,
-      "compatibility": "Requires Eidos Lite 0.29.0 or later with Plugin API 3.7.0. CLI Serve, Android and iOS are unsupported. Requires WebGL and browser workers; online basemap uses OpenFreeMap.",
+      "compatibility": "Desktop requires Eidos Lite 0.29.0 or later with Plugin API 3.7.0. CLI Serve is unsupported. Requires WebGL and browser workers; online basemap uses OpenFreeMap. Android and iOS require builds with mobile plugin support.",
       "icon": {
         "paths": [
           "M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3V6z",
@@ -164,6 +169,7 @@
       }
     },
     {
+      "mobile": true,
       "id": "eidos.smart-actions",
       "name": "Smart Actions",
       "description": "Use Jev to classify requests, assess urgency and score feedback, then write results to your table.",
@@ -174,7 +180,7 @@
       "asset": "eidos.smart-actions-0.4.2.eidos-plugin",
       "sha256": "5ac21fe7bdb47f5cf43a22a848af4f92b490b2af7101a0684a452236168e6115",
       "preview": false,
-      "compatibility": "Requires Eidos Lite 0.29.0 or later with Plugin API 3.7.0. CLI Serve, Android and iOS are unsupported.",
+      "compatibility": "Desktop requires Eidos Lite 0.29.0 or later with Plugin API 3.7.0. CLI Serve is unsupported. Android and iOS require builds with mobile plugin support.",
       "icon": {
         "paths": [
           "M12 3v4m0 10v4M3 12h4m10 0h4M6 6l3 3m6 6 3 3M6 18l3-3m6-6 3-3"
@@ -197,6 +203,7 @@
       }
     },
     {
+      "mobile": true,
       "id": "eidos.map",
       "name": "Map",
       "description": "Explore table records on a MapLibre map using latitude and longitude fields.",
@@ -207,7 +214,7 @@
       "asset": "eidos.map-0.3.0.eidos-plugin",
       "sha256": "f4150009b502003ba00ae8c123fbcba518ad31d6184205b58bd0f3fdbff410fb",
       "preview": false,
-      "compatibility": "Requires Eidos Lite 0.20.0 or Eidos CLI 3.0.0 or later with Plugin API 3.0.0.",
+      "compatibility": "Desktop requires Eidos Lite 0.20.0 or Eidos CLI 3.0.0 or later with Plugin API 3.0.0. Android and iOS require builds with mobile plugin support.",
       "icon": {
         "paths": [
           "M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3V6z",
@@ -217,6 +224,7 @@
       }
     },
     {
+      "mobile": true,
       "id": "eidos.markmap",
       "name": "Markmap",
       "description": "Visualize Markdown documents as interactive mindmaps.",
@@ -227,7 +235,7 @@
       "asset": "eidos.markmap-0.4.0.eidos-plugin",
       "sha256": "e18d3948a85d5add1322d974f2d0637b46161b0ae8cebdc2b67e275ea8347de0",
       "preview": false,
-      "compatibility": "Requires Eidos Lite 0.29.0 or later with Plugin API 3.7.0. CLI Serve, Android and iOS are unsupported.",
+      "compatibility": "Desktop requires Eidos Lite 0.29.0 or later with Plugin API 3.7.0. CLI Serve is unsupported. Android and iOS require builds with mobile plugin support.",
       "icon": {
         "paths": [
           "M12 3a3 3 0 0 0-3 3c0 .3.05.59.14.86l-4.29 2.5a3 3 0 0 0-1.85-.36 3 3 0 1 0 3 3c0-.3-.05-.59-.14-.86l4.29-2.5a3 3 0 0 0 1.85.36 3 3 0 0 0 1.85-.36l4.29 2.5c-.09.27-.14.56-.14.86a3 3 0 1 0 3-3 3 3 0 0 0-1.85.36l-4.29-2.5c.09-.27.14-.56.14-.86a3 3 0 0 0-3-3z"
@@ -250,6 +258,7 @@
       }
     },
     {
+      "mobile": true,
       "id": "eidos.chart",
       "name": "Chart",
       "description": "Visualize table records with charts, summary metrics, and Calendar Heatmap.",
@@ -260,7 +269,7 @@
       "asset": "eidos.chart-0.4.1.eidos-plugin",
       "sha256": "ac95c5c9e4a742d429e2474c33cabbbe0e2a80d8e97b916405bdb7cf8fd1c159",
       "preview": false,
-      "compatibility": "Requires Eidos Lite 0.20.0 or Eidos CLI 3.0.0 or later with Plugin API 3.0.0. Native PNG export and embedded Dashboard presentation require Lite 0.22.1.",
+      "compatibility": "Desktop requires Eidos Lite 0.20.0 or Eidos CLI 3.0.0 or later with Plugin API 3.0.0. Native PNG export and embedded Dashboard presentation require Lite 0.22.1. Android and iOS require builds with mobile plugin support.",
       "icon": {
         "paths": [
           "M3 3v18h18",
@@ -271,6 +280,7 @@
       }
     },
     {
+      "mobile": false,
       "id": "eidos.dashboard",
       "name": "Dashboard",
       "description": "Arrange saved views and ordinary files into dashboards with draggable, resizable panels.",
@@ -307,6 +317,7 @@
       }
     },
     {
+      "mobile": true,
       "id": "eidos.journals",
       "name": "Journals",
       "description": "Open or create today's Markdown journal with a yearly writing heatmap, streaks, and recent entries overview.",
@@ -317,7 +328,7 @@
       "asset": "eidos.journals-0.5.3.eidos-plugin",
       "sha256": "d3528fe5046e041910f7178a17aa1b629db5adb74d78fff3e898654c8583d528",
       "preview": false,
-      "compatibility": "Requires Eidos Lite 0.20.0 or later with Plugin API 3.0.0. Android requires a build with plugin Page navigation support. Not supported by CLI Serve.",
+      "compatibility": "Desktop requires Eidos Lite 0.20.0 or later with Plugin API 3.0.0. Not supported by CLI Serve. Android and iOS require builds with plugin Page navigation.",
       "icon": {
         "paths": [
           "M8 2v4",
@@ -330,6 +341,7 @@
     },
     {
       "kind": "theme",
+      "mobile": false,
       "id": "eidos.forest-theme",
       "name": "Forest",
       "description": "A standalone warm paper light palette and deep forest dark palette for Eidos Lite.",
@@ -365,6 +377,7 @@
     },
     {
       "kind": "theme",
+      "mobile": false,
       "id": "eidos.maple-theme",
       "name": "Maple Mono",
       "description": "A standalone theme with bundled Maple Mono fonts and warm maple light and dark palettes.",
@@ -399,6 +412,7 @@
     },
     {
       "kind": "theme",
+      "mobile": false,
       "id": "eidos.flexoki-theme",
       "name": "Flexoki",
       "description": "Warm paper and deep ink palettes with a soft teal accent for Eidos Lite.",
