@@ -2,6 +2,43 @@
   "schemaVersion": 1,
   "plugins": [
     {
+      "id": "eidos.voice-diary-mobile",
+      "name": "Voice Diary Mobile",
+      "description": "Browse, play back, and edit existing Voice Diary Markdown and WAV entries on iOS and Android.",
+      "localization": {
+        "defaultLocale": "en",
+        "messages": {
+          "en": {
+            "plugin.name": "Voice Diary Mobile",
+            "plugin.description": "Browse, play back, and edit existing Voice Diary Markdown and WAV entries on iOS and Android."
+          },
+          "zh-CN": {
+            "plugin.name": "语音日记（移动版）",
+            "plugin.description": "在 iOS 和 Android 上浏览、回放并编辑已有的语音日记 Markdown 与 WAV 记录。"
+          }
+        },
+        "name": "%plugin.name%",
+        "description": "%plugin.description%"
+      },
+      "category": "knowledge-and-writing",
+      "repo": "eidos-space/eidos-voice-diary-plugin",
+      "version": "0.2.0",
+      "tag": "v0.2.0",
+      "asset": "eidos.voice-diary-mobile-0.2.0.eidos-plugin",
+      "sha256": "d46e67e2205a333f74aa871f75ffadb4b355f6d0c5c28300b0537b7cc0f4cedb",
+      "mobile": true,
+      "preview": false,
+      "compatibility": "iOS and Android (Plugin API 3.7). Browse and edit existing entries, play WAV up to 16 MiB. No recording or transcription.",
+      "icon": {
+        "paths": [
+          "M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z",
+          "M19 10v2a7 7 0 0 1-14 0v-2",
+          "M12 19v3",
+          "M8 22h8"
+        ]
+      }
+    },
+    {
       "mobile": true,
       "id": "eidos.canvas",
       "name": "Canvas",
